@@ -26,7 +26,7 @@ class TitlePatternResolverTest extends MediaWikiIntegrationTestCase {
 		$this->assertSame( $output, $this->resolver->resolve( $input ) );
 	}
 
-	public function provideResolve(): array {
+	public static function provideResolve(): array {
 		return [
 			'No patterns' => [ 'ABC', 'ABC' ],
 			'A date without format' => [ 'A {date}', 'A 2026-05-22' ],
