@@ -3,7 +3,8 @@
 		"authors": [
 			"Alshamiri1",
 			"Meno25",
-			"محمد أحمد عبد الفتاح"
+			"محمد أحمد عبد الفتاح",
+			"Mohammed Qays"
 		]
 	},
 	"redirectmanager-desc": "إدارة عمليات إعادة توجيه الصفحة من داخل نموذج التحرير.",
@@ -18,9 +19,9 @@
 	"redirectmanager-redirect-page-exists": "إعادة التوجيه المطلوبة موجودة بالفعل. يرجى تحريره يدويًا.",
 	"redirectmanager-invalid-target": "الهدف المطلوب لإعادة التوجيه (' $1 ') ليس عنوان صفحة صالحًا.",
 	"redirectmanager-no-target": "الهدف المطلوب لإعادة التوجيه (\" $1 \") غير موجود.",
-	"redirectmanager-edit-summary": "تمت إضافة إعادة التوجيه عبر مربع حوار RedirectManager.",
+	"redirectmanager-edit-summary": "أضيفت تحويلة عبر مربع حوار RedirectManager.",
 	"tag-redirectmanager": "مدير التحويلات",
-	"tag-redirectmanager-description": "تمت إضافة عمليات إعادة التوجيه بواسطة مربع الحوار RedirectManager.",
+	"tag-redirectmanager-description": "أضيفت تحويلات عبر مربع الحوار RedirectManager.",
 	"redirectmanager-existing-redirects": "عمليات إعادة التوجيه الحالية إلى $1 :",
 	"redirectmanager-no-redirects-found": "لم يتم العثور على عمليات إعادة توجيه.",
 	"redirectmanager-link-title": "افتح إعادة التوجيه في علامة تبويب جديدة.",
@@ -30,6 +31,6 @@
 	"redirectmanager-insert": "إدراج",
 	"redirectmanager-insert-title": "قم بلصق اسم إعادة التوجيه في النص.",
 	"redirectmanager-delete-redirect": "حذف",
-	"redirectmanager-delete-redirect-title": "حذف إعادة التوجيه.",
+	"redirectmanager-delete-redirect-title": "حذف التحويلة.",
 	"redirectmanager-api-error": "حدث خطأ."
 }

@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
+	"redirectmanager-copied-to-clipboard": "کپی شد!",
 	"redirectmanager-api-error": "خطایی رخ داد."
 }
