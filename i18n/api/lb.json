@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Volvox"
+		]
+	},
+	"apihelp-redirectmanager-param-redirect": "Den Numm vun der Viruleedung, den Numm vun der Quellsäit.",
+	"apihelp-redirectmanager-param-target": "D'Säit, op déi virugeleet soll ginn, den Numm vun der Zilsäit."
+}
