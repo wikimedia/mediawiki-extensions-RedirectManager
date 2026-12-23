@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-redirectmanager-summary": "صفحیاں دے ری ڈائریکٹ سنبھالو ([[mw:Special:MyLanguage/Extension:RedirectManager|RedirectManager ایکسٹینشن]] نال)۔",
+	"apihelp-redirectmanager-param-redirect": "ری ڈائریکٹ دا ناں، ذریعہ صفحہ ناں۔",
+	"apihelp-redirectmanager-param-target": "اوہ صفحہ جتھاں ری ڈائریکٹ اشارہ کریسی، منزل صفحہ ناں۔",
+	"apihelp-redirectmanager-example-1": "Manual of Style شارٹ کٹ کوں ایندے اصل صفحے تے ری ڈائریکٹ کرو۔",
+	"apihelp-redirectmanagerpatterns-summary": "[[mw:Special:MyLanguage/Extension:RedirectManager|RedirectManager ایکسٹینشن]] نال صفحہ عنوان نمونے حل کرو۔",
+	"apihelp-redirectmanagerpatterns-param-patterns": "صفحہ عنوان نمونے، اختیاری طور تے <code>{number}</code>، <code>{date}</code> وغیرہ جیہے پلیس ہولڈر نال۔",
+	"apihelp-redirectmanagerpatterns-example-1": "اڄ دی تاریخ آلا مثال صفحہ عنوان گھنو۔"
+}
