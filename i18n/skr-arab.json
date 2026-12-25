@@ -1,14 +1,33 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"redirectmanager-desc": "ترمیم فارم دے اندر توں صفحے دے ری ڈائریکٹ سنبھالو۔",
+	"redirectmanager-title": "ری ڈائریکٹ منتظم",
 	"redirectmanager-close": "بند کرو",
 	"redirectmanager-help": "مدد",
+	"redirectmanager-help-title": "ورتن آلا کتابچہ پڑھو",
+	"redirectmanager-newredirect-field": "نواں ری ڈائریکٹ شامل کرو:",
+	"redirectmanager-newredirect-button": "شامل کرو",
 	"redirectmanager-newredirect-button-title": "نواں ریڈائرکٹ خلقو۔",
+	"redirectmanager-redirect-page-invalid": "منگیا ڳیا ری ڈائریکٹ درست صفحہ عنوان کائنی۔ مہربانی کر تے ٻیا عنوان درج کرو۔",
+	"redirectmanager-invalid-target": "ایں ری ڈائریکٹ دا منگیا ڳیا ہدف ('$1') درست صفحہ عنوان کائنی۔",
+	"redirectmanager-no-target": "ایں ری ڈائریکٹ دا منگیا ڳیا ہدف ('$1') موجود کائنی۔",
+	"redirectmanager-edit-summary": "RedirectManager مکالمے راہیں ری ڈائریکٹ شامل کیتا ڳیا۔",
+	"tag-redirectmanager": "ری ڈائریکٹ مینیجر",
+	"tag-redirectmanager-description": "",
+	"redirectmanager-existing-redirects": "$1 تے موجودہ ری ڈائریکٹ:",
+	"redirectmanager-no-redirects-found": "کوئی ری ڈائریکٹ کائنی لبھیا۔",
+	"redirectmanager-link-title": "ری ڈائریکٹ کوں نویں ٹیب وچ کھولو۔",
 	"redirectmanager-copy-to-clipboard": "نقل کرو",
+	"redirectmanager-copy-to-clipboard-title": "ری ڈائریکٹ دا ناں کلپ بورڈ وچ نقل کرو۔",
 	"redirectmanager-copied-to-clipboard": "نقل تھی ڳئے!",
+	"redirectmanager-insert": "داخل کرو",
+	"redirectmanager-insert-title": "ری ڈائریکٹ دا ناں متن وچ چسپاں کرو۔",
 	"redirectmanager-delete-redirect": "مٹاؤ",
+	"redirectmanager-delete-redirect-title": "ری ڈائریکٹ مٹاوو۔",
 	"redirectmanager-api-error": "ہک خرابی تھی ڳئی۔"
 }
